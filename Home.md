@@ -10,7 +10,7 @@ suggest
 options: depth of knowledge (values TBD)
 
 cfgfile:
-* check stack overflow profile and mastered flags
+* check stack overflow profile and mastered flags (possible leverage of [SO graphofknowledge.appspot.com](https://graphofknowledge.appspot.com/tagid/fft), [article](https://meta.stackexchange.com/questions/265762/techgraph-the-landscape-of-a-tag-tech-in-stack-overflow)
 * check local installed info?
 
 command: check/test/learn/refresh
